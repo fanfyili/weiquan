@@ -38,6 +38,86 @@
 .tile.photo-unavailable,.intro-image.photo-unavailable,.banquet-photo.photo-unavailable,.stop-card.photo-unavailable{position:relative}
 .photo-unavailable:before{content:'照片來源暫時無法連線';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#f0f5ef;font-size:14px;background:linear-gradient(135deg,#204b40,#486d58)}
 .gallery-source a{font-weight:700;color:#244f42;text-decoration:underline;text-underline-offset:3px}
+
+/* 2026-12-08: Mobile itinerary readability and layout correction. */
+/* Fix the accidental dark background introduced by the photograph fallback styles. */
+.stop-card{background-color:#fff;color:#173f36}
+.stop-card h3{color:#173f36}
+.stop-card p{color:#466359}
+.stop-card.photo-unavailable:before{display:none}
+@media (max-width:680px){
+  .timeline{width:100%;max-width:100%}
+  .timeline:before{left:57px;top:22px;bottom:20px;border-left-color:#9fbab0}
+  .stop{grid-template-columns:50px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0}
+  .time{font-size:18px;font-weight:900;color:#175348;line-height:1.4;white-space:nowrap;text-align:right;padding:15px 0 0}
+  .stop-card,.stop-card.compact{
+    display:flex;
+    flex-direction:column;
+    grid-template-columns:unset;
+    width:100%;
+    min-width:0;
+    min-height:0;
+    overflow:hidden;
+    border-radius:18px;
+    background:#194a40;
+    color:#fffdf7;
+    border:1px solid #2e6356;
+    box-shadow:0 10px 25px rgba(11,48,37,.16);
+  }
+  .stop-copy{order:1;padding:21px 19px 22px;min-width:0}
+  .stop-num{font-size:13px;line-height:1.55;letter-spacing:.1em;color:#f2c98d;font-weight:900}
+  .stop-card h3{
+    font-size:23px;
+    line-height:1.48;
+    letter-spacing:.005em;
+    color:#fffefb;
+    font-weight:800;
+    margin:9px 0 11px;
+    overflow-wrap:anywhere;
+  }
+  .stop-card p{
+    font-size:16px;
+    line-height:1.85;
+    color:#eff8f0;
+    font-weight:500;
+    letter-spacing:.01em;
+    margin:0;
+  }
+  .stop-card img{
+    order:2;
+    display:block;
+    flex:none;
+    width:100%;
+    height:174px;
+    aspect-ratio:16/9;
+    object-fit:cover;
+    object-position:center;
+    border-top:1px solid rgba(255,255,255,.18)
+  }
+  .stop-card.compact .stop-copy{padding:23px 19px 25px}
+  .stop-card.photo-unavailable img{display:none}
+  .stop-card.photo-unavailable::after{
+    content:'景點照片暫時無法顯示';
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height:145px;
+    font-size:14px;
+    text-align:center;
+    color:#d5e5dc;
+    background:#2c5f50;
+  }
+  .schedule-bottom{font-size:14px;line-height:1.85;color:#325a4d}
+}
+@media (max-width:360px){
+  .stop{grid-template-columns:49px minmax(0,1fr);gap:11px}
+  .timeline:before{left:55px}
+  .time{font-size:17px}
+  .stop-copy,.stop-card.compact .stop-copy{padding:19px 16px 20px}
+  .stop-card h3{font-size:21px}
+  .stop-card p{font-size:15px}
+}
+
 </style>
 </head>
 <body>
