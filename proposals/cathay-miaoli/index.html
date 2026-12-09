@@ -366,8 +366,8 @@ let frameResizer=null;
 function syncFrameHeight(){
   try{
     const d=highFrame.contentDocument;if(!d)return;
-    const height=Math.max(d.documentElement.scrollHeight,d.body?.scrollHeight||0);
-    if(Number.isFinite(height)&&height>500)highFrame.style.height=(Math.ceil(height)+4)+'px';
+    const height=Math.ceil(Math.max(d.body?.scrollHeight||0,d.body?.offsetHeight||0));
+    if(Number.isFinite(height)&&height>500&&Math.abs(highFrame.getBoundingClientRect().height-height)>1)highFrame.style.height=height+'px';
   }catch(e){}
 }
 highFrame.addEventListener('load',()=>{
