@@ -411,7 +411,7 @@ function activate(name,scroll=true){
   const url=new URL(location.href);
   if(trip==='kaohsiung')url.searchParams.set('trip','kaohsiung');
   else url.searchParams.delete('trip');
-  history.replaceState(null,'',url.pathname+url.search);
+  history.replaceState(null,'',url.pathname+url.search+(trip==='miaoli'?url.hash:''));
   if(scroll){bar.scrollIntoView({behavior:'smooth',block:'start'});}
 }
 for(const btn of buttons)btn.addEventListener('click',()=>activate(btn.dataset.trip));
