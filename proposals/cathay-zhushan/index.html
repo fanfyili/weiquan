@@ -222,7 +222,7 @@
 <span class="venue">2027/1/14（四）11:30–14:00<br>漢來海港巨蛋店｜漢神巨蛋 5 樓</span>
 </div></div></section>
 <section class="section quote" id="estimate"><div class="wrap"><div class="quote-head"><div class="eyebrow">YOUR GROUP BUDGET · JAN 14</div>
-<h2 class="title">人數一調整，<br>整團預算馬上算給你。</h2><p>活動已定在平日 1／14，午餐以漢來海港公開餐價每人 NT$890 加 10% 服務費估列。依一車 30～40 人即時連動計算。</p></div>
+<h2 class="title">人數一調整，<br>整團預算馬上算給你。</h2><p>活動已定在平日 1／14，午餐以漢來海港公開餐價每人 NT$890 加 10% 服務費估列，另含每人 1 件紀念 T-shirt（NT$530／件）。依一車 30～40 人即時連動計算。</p></div>
 <div class="quote-board"><div class="quote-controls">
 <div class="headrow"><div><div class="control-label">預計出遊人數</div><div class="control-help">一車 30～40 人，左右調整</div></div><div class="number"><span id="paxNumber">40</span><span class="pax-unit"> 人</span></div></div>
 <div class="stepper"><button type="button" id="less" aria-label="減少一人">−</button><input type="range" id="pax" min="30" max="40" value="40" step="1" aria-label="出遊人數"><button type="button" id="more" aria-label="增加一人">＋</button></div>
@@ -232,17 +232,18 @@
 <div class="quote-setup"><span>活動日期 <b>1／14（四）</b></span><span>餐費合計 <b id="foodTotal">NT$39,160</b></span></div>
 </div>
 <div class="quote-outcome"><div class="eyebrow">ESTIMATED GROUP TOTAL</div>
-<div class="total-caption">預估整車總費用</div><div class="total"><small>NT$</small><span id="grandTotal">79,160</span></div>
-<div class="avg">平均每位 <strong id="perPerson">NT$1,979</strong></div><hr>
+<div class="total-caption">預估整車總費用</div><div class="total"><small>NT$</small><span id="grandTotal">100,360</span></div>
+<div class="avg">平均每位 <strong id="perPerson">NT$2,509</strong></div><hr>
 <div class="costline"><span>整車共同費用</span><b id="fixedCost">NT$20,000</b></div>
 <div class="costline"><span>其他每人費用</span><b id="variableCost">NT$20,000</b></div>
+<div class="costline"><span>紀念 T-shirt（每人 1 件 × NT$530）</span><b id="shirtCost">NT$21,200</b></div>
 <div class="costline"><span>自助午宴</span><b id="mealCost">NT$35,600</b></div>
 <div class="costline"><span>餐廳服務費 10%</span><b id="serviceCost">NT$3,560</b></div>
 <p class="quote-note">本試算為企劃預估，非正式團體報價或已完成訂位。巨蛋店公告營業至 2027/2/14，1/14 尚在營業期間，但 30～40 人團體座位必須確認。</p>
 </div></div>
 <details class="quote-details"><summary><span>完整費用明細 <span class="summary-detail">　點開查看</span></span><span aria-hidden="true">＋</span></summary>
-<div class="detail-body"><p class="scroll-hint">手機可左右滑動查看各項費用 ↔</p><table class="bill"><thead><tr><th>費用項目</th><th>單位</th><th>數量</th><th>單價</th><th>小計</th></tr></thead><tbody id="billRows"></tbody><tfoot><tr><td colspan="4">預估總費用</td><td id="billTotal">NT$79,160</td></tr></tfoot></table>
-<p class="disclaimer">固定費用依原報價估算遊覽車、司機、領隊及停車費；每人費用包含保險、行政代辦、回程點心。午宴以 1/14 平日公開餐價 NT$890＋10% 服務費試算。醒村一般入園與漢神巨蛋自由逛街未另列費用，購物自理；渡輪、旗津單車、小火車等舊路線費用均未納入。價格及訂位條件以正式洽詢結果為準。</p></div></details>
+<div class="detail-body"><p class="scroll-hint">手機可左右滑動查看各項費用 ↔</p><table class="bill"><thead><tr><th>費用項目</th><th>單位</th><th>數量</th><th>單價</th><th>小計</th></tr></thead><tbody id="billRows"></tbody><tfoot><tr><td colspan="4">預估總費用</td><td id="billTotal">NT$100,360</td></tr></tfoot></table>
+<p class="disclaimer">固定費用依原報價估算遊覽車、司機、領隊及停車費；每人費用包含保險、行政代辦、回程點心；另新增每人 1 件紀念 T-shirt，單價 NT$530，依參加人數計算。午宴以 1/14 平日公開餐價 NT$890＋10% 服務費試算。醒村一般入園與漢神巨蛋自由逛街未另列費用，購物自理；渡輪、旗津單車、小火車等舊路線費用均未納入。價格及訂位條件以正式洽詢結果為準。</p></div></details>
 <details class="quote-details" id="customerPriceDetails">
 <summary><span>另外試算對客團費 <span class="summary-detail">　自行輸入每人售價</span></span><span aria-hidden="true">＋</span></summary>
 <div class="detail-body"><div class="customer-price-grid">
@@ -270,20 +271,22 @@ const fmt=n=>new Intl.NumberFormat('zh-TW',{maximumFractionDigits:0}).format(n);
 const money=n=>'NT$'+fmt(n);
 const fixed=[['43人座高級遊覽車',14000,'車'],['司機專業服務費',2500,'車'],['領隊隨團服務費',3000,'車'],['過路清潔停車費暫估',500,'車']];
 const person=[['旅行業責任保險',150,'人'],['代辦服務費',200,'人'],['回程點心',150,'人']];
-const buffetUnit=890, serviceRate=0.1;let people=40,quote={};
+const buffetUnit=890, serviceRate=0.1, shirtUnit=530;let people=40,quote={};
 const row=(label,unit,count,unitPrice)=>'<tr><td>'+label+'</td><td>'+unit+'</td><td>'+count+'</td><td>'+money(unitPrice)+'</td><td>'+money(count*unitPrice)+'</td></tr>';
 function calc(){
  people=Number($('pax').value);
  const fixedCost=fixed.reduce((sum,v)=>sum+v[1],0);
  const variable=people*person.reduce((sum,v)=>sum+v[1],0);
+ const shirt=people*shirtUnit;
  const meal=people*buffetUnit;
  const service=Math.round(meal*serviceRate);
- const total=fixedCost+variable+meal+service;
+ const total=fixedCost+variable+shirt+meal+service;
  $('paxNumber').textContent=people;
  $('grandTotal').textContent=fmt(total);
  $('perPerson').textContent='NT$'+(total/people).toLocaleString('zh-TW',{maximumFractionDigits:2});
  $('fixedCost').textContent=money(fixedCost);
  $('variableCost').textContent=money(variable);
+ $('shirtCost').textContent=money(shirt);
  $('mealCost').textContent=money(meal);
  $('serviceCost').textContent=money(service);
  $('foodTotal').textContent=money(meal+service);
@@ -295,11 +298,13 @@ function calc(){
  for(const v of fixed)rows.push(row(v[0],v[2],1,v[1]));
  rows.push('<tr class="subhead"><td colspan="5">隨人數連動費用</td></tr>');
  for(const v of person)rows.push(row(v[0],v[2],people,v[1]));
+ rows.push('<tr class="subhead"><td colspan="5">紀念品・每人一件</td></tr>');
+ rows.push(row('紀念 T-shirt（每人 1 件）','件',people,shirtUnit));
  rows.push('<tr class="subhead"><td colspan="5">漢來海港巨蛋店・1/14 平日午餐</td></tr>');
  rows.push(row('Buffet 平日午餐','人',people,buffetUnit));
  rows.push(row('餐廳服務費 10%','人',people,buffetUnit*serviceRate));
  $('billRows').innerHTML=rows.join('');
- quote={people,fixedCost,variable,meal,service,total};
+ quote={people,fixedCost,variable,shirt,meal,service,total};
 }
 $('pax').addEventListener('input',calc);
 $('less').addEventListener('click',()=>{$('pax').value=Math.max(30,people-1);calc()});
@@ -323,7 +328,7 @@ let toastTimer;
 function toast(text){$('toast').textContent=text;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),2500)}
 $('copyQuote').addEventListener('click',async()=>{
  const q=quote;
- const lines=['國泰人壽竹鴻通訊處｜2027/1/14（四）高雄尾牙一日','竹山出發 → 岡山醒村 → 漢來海港巨蛋店自助午宴 → 漢神巨蛋 Shopping → 返回竹山','參加人數：'+q.people+' 人','整車共同費用：'+money(q.fixedCost),'其他每人服務：'+money(q.variable),'漢來海港午餐：'+money(q.meal),'餐廳10%服務費：'+money(q.service),'整車預估團費：'+money(q.total),'平均每人：NT$'+(q.total/q.people).toFixed(2),'團體座位與正式報價待確認。'];
+ const lines=['國泰人壽竹鴻通訊處｜2027/1/14（四）高雄尾牙一日','竹山出發 → 岡山醒村 → 漢來海港巨蛋店自助午宴 → 漢神巨蛋 Shopping → 返回竹山','參加人數：'+q.people+' 人','整車共同費用：'+money(q.fixedCost),'其他每人服務：'+money(q.variable),'紀念 T-shirt（'+q.people+' 件 × NT$530）：'+money(q.shirt),'漢來海港午餐：'+money(q.meal),'餐廳10%服務費：'+money(q.service),'整車預估團費：'+money(q.total),'平均每人：NT$'+(q.total/q.people).toFixed(2),'團體座位與正式報價待確認。'];
  try{await navigator.clipboard.writeText(lines.join(String.fromCharCode(10)));toast('試算內容已複製，可貼到 LINE')}catch(e){toast('請使用瀏覽器的複製功能')}
 });
 
