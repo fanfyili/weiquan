@@ -185,6 +185,70 @@
 .bus-cost-hint{color:#315a4e;font-weight:700;font-size:14px;line-height:1.7;max-width:260px}
 .bus-allocation{color:#356353;background:#e9f3ed;border-radius:9px;padding:10px 14px;margin:15px 0 0;font-size:14px;font-weight:700;line-height:1.8;overflow-wrap:anywhere}
 @media(max-width:680px){.bus-select-row{align-items:stretch;flex-direction:column;gap:7px}.bus-select-row select{width:100%;font-size:19px}.bus-cost-hint{max-width:100%;font-size:14px}.bus-allocation{font-size:14px;padding:11px 12px}}
+
+/* Separate A4 print artifact; does not alter itinerary page layout. */
+.pdf-download-btn{background:#194d3e!important;color:#fff!important;border-color:#194d3e!important;display:inline-flex;align-items:center;gap:9px}
+.pdf-download-btn:disabled{opacity:.65;cursor:progress}
+.pdf-download-note{color:#426254;font-size:13px;line-height:1.9;margin:16px 0 0;text-align:center;font-weight:600}
+#contractPdfRoot{position:absolute;left:-12000px;top:0;width:794px;display:flex;flex-direction:column;z-index:-1;pointer-events:none;opacity:1}
+#contractPdfRoot *{box-sizing:border-box}
+#contractPdfRoot .cp-page{width:794px;height:1123px;position:relative;flex:0 0 1123px;background:#fffefa;color:#213f36;padding:57px 65px 46px;font:13px/1.65 'Noto Sans TC','Noto Sans CJK TC',Arial,sans-serif;overflow:hidden;letter-spacing:0}
+#contractPdfRoot .cp-header{display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:1px solid #bdcfc0;padding-bottom:21px}
+#contractPdfRoot .cp-brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:16px;color:#143c30;line-height:1.3}
+#contractPdfRoot .cp-logo{display:block;width:42px;height:42px;object-fit:contain}
+#contractPdfRoot .cp-brand small{font-size:9px;font-weight:600;letter-spacing:.14em;color:#667a6d;display:block;margin-top:3px}
+#contractPdfRoot .cp-tag{border:1px solid #d0dfd2;background:#eef4ec;color:#2d604d;padding:7px 10px;border-radius:80px;font-size:10px;font-weight:800;white-space:nowrap}
+#contractPdfRoot .cp-kicker{font-size:10px;letter-spacing:.2em;color:#a17b49;font-weight:900}
+#contractPdfRoot .cp-headline{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin:30px 0 23px}
+#contractPdfRoot .cp-h1{font-size:39px;line-height:1.45;letter-spacing:.03em;font-weight:900;color:#173e33;margin:6px 0}
+#contractPdfRoot .cp-subtitle{font-size:14px;color:#3e6454;line-height:1.8;margin:12px 0 0}
+#contractPdfRoot .cp-day{min-width:146px;background:#16473c;border-radius:13px;color:#fff;text-align:center;padding:25px 12px 24px}
+#contractPdfRoot .cp-day strong{display:block;font-size:40px;line-height:1.1;font-weight:900}
+#contractPdfRoot .cp-day small{display:block;color:#d1ead9;font-size:10px;line-height:1.6;letter-spacing:.18em;margin-top:8px}
+#contractPdfRoot .cp-route-strip{background:#eaf1e8;border-radius:9px;color:#1e5848;font-weight:900;font-size:12px;padding:14px 16px;white-space:nowrap}
+#contractPdfRoot .cp-section-head{display:flex;justify-content:space-between;align-items:baseline;margin:29px 0 10px}
+#contractPdfRoot .cp-section-head b{font-size:18px;color:#194838}
+#contractPdfRoot .cp-section-head span{font-size:9px;letter-spacing:.12em;color:#8b9b8d}
+#contractPdfRoot .cp-rows{list-style:none;margin:0;padding:0;border-top:1px solid #cddccf}
+#contractPdfRoot .cp-rows li{display:grid;grid-template-columns:119px 1fr;gap:12px;padding:11px 0 12px;border-bottom:1px solid #e0e8df}
+#contractPdfRoot .cp-rows time{color:#256951;font-size:14px;font-weight:900;padding-top:3px;white-space:nowrap}
+#contractPdfRoot .cp-rows h3{color:#1b4337;font-size:15px;font-weight:900;line-height:1.5;margin:0 0 3px}
+#contractPdfRoot .cp-rows p{color:#4a6558;font-size:11px;line-height:1.72;margin:0}
+#contractPdfRoot .cp-metas{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:12px;margin-top:24px}
+#contractPdfRoot .cp-meta{background:#edf4ed;border-radius:7px;padding:12px 14px}
+#contractPdfRoot .cp-meta span{font-size:10px;color:#5f7768;display:block}
+#contractPdfRoot .cp-meta b{font-size:13px;color:#164b3c;display:block;margin-top:5px}
+#contractPdfRoot .cp-notebox{border-left:3px solid #c9a06c;background:#faf6ee;color:#536459;margin-top:22px;padding:13px 16px;font-size:11px;line-height:1.85}
+#contractPdfRoot .cp-bottom{position:absolute;bottom:40px;left:65px;right:65px;border-top:1px solid #bccbbf;padding-top:13px;display:flex;justify-content:space-between;align-items:center;color:#62786b;font-size:9px}
+#contractPdfRoot .cp-bottom strong{letter-spacing:.12em;color:#164a39}
+#contractPdfRoot .cp-page2-heading{margin:24px 0 22px}
+#contractPdfRoot .cp-h2{font-size:30px;font-weight:900;color:#164337;margin:5px 0 4px}
+#contractPdfRoot .cp-page2-heading p{font-size:12px;color:#60786d;line-height:1.85;margin:0}
+#contractPdfRoot .cp-facts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:11px;margin:20px 0 25px}
+#contractPdfRoot .cp-fact{background:#edf3ec;padding:13px 15px;border-radius:7px}
+#contractPdfRoot .cp-fact small{display:block;font-size:10px;color:#5d7869}
+#contractPdfRoot .cp-fact strong{display:block;font-size:20px;color:#1b513f;margin-top:4px}
+#contractPdfRoot .cp-fee{display:grid;grid-template-columns:1fr 1fr;gap:20px;background:#f9fbf7;border:1.5px solid #a6bdac;border-radius:11px;padding:23px 22px}
+#contractPdfRoot .cp-fee small{font-size:12px;font-weight:800;color:#517464;display:block}
+#contractPdfRoot .cp-fee strong{font-size:19px;color:#143f34;display:block;margin-top:14px;letter-spacing:.01em;white-space:nowrap}
+#contractPdfRoot .cp-pricehint{font-size:10px;color:#8a6136;margin:9px 0 20px}
+#contractPdfRoot .cp-subhead{font-size:17px;color:#1b4c3a;font-weight:900;margin:0 0 12px}
+#contractPdfRoot .cp-includes{padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:9px 11px;list-style:none}
+#contractPdfRoot .cp-includes li{background:#eef4ed;border-radius:6px;padding:10px 11px;line-height:1.6;font-size:11px;color:#254d3e;min-height:40px}
+#contractPdfRoot .cp-includes li:before{content:"✓";font-weight:900;color:#32835d;margin-right:5px}
+#contractPdfRoot .cp-exclusions{font-size:11px;color:#486555;line-height:1.75;margin:16px 0}
+#contractPdfRoot .cp-terms{border-top:1px solid #d7e3d8;padding-top:14px;color:#425e4c;font-size:11px;line-height:1.85;margin-top:12px}
+#contractPdfRoot .cp-terms strong{color:#174b3c}
+#contractPdfRoot .cp-sign-head{font-size:16px;font-weight:900;color:#1d4e3b;margin:25px 0 11px}
+#contractPdfRoot .cp-signs{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#contractPdfRoot .cp-sign{border:1px solid #bbcbbf;border-radius:8px;min-height:142px;padding:15px 17px;position:relative}
+#contractPdfRoot .cp-sign b{display:block;color:#1c4d3d;font-size:13px}
+#contractPdfRoot .cp-sign small{display:block;color:#677b6e;font-size:10px;margin-top:10px}
+#contractPdfRoot .cp-lines{margin-top:13px;font-size:11px;line-height:2.5;color:#5b7767}
+#contractPdfRoot .cp-stamp{position:absolute;bottom:10px;right:13px;font-size:9px;color:#99a99d}
+#contractPdfRoot .cp-finalnote{font-size:10px;line-height:1.8;color:#64796b;margin-top:18px}
+@media(max-width:680px){.pdf-download-note{font-size:12px;line-height:1.8}.pdf-download-btn{width:100%;justify-content:center}}
+
 </style>
 </head>
 
@@ -263,8 +327,8 @@
 <div class="trip-quote-field"><label for="publicRate">每人對客團費（NT$）</label><input id="publicRate" type="number" inputmode="numeric" min="1" max="1000000" step="1" placeholder="請輸入每人售價" aria-describedby="tripQuotePolicy" autocomplete="off"></div>
 </div><p class="customer-total-label">對客整團試算金額</p><output id="publicTotal" aria-live="polite">請先輸入每人團費</output>
 <p class="disclaimer" id="tripQuotePolicy">此區將自行輸入的每人售價乘以全團總人數，並隨遊覽車台數調整可選人數。上方明細屬初步費用預估，尚非正式對客售價；最終團費依實際訂位與採購確定。</p></div></details>
-<div class="quote-action"><button type="button" id="copyQuote" class="sub-button primary">複製目前試算結果　↗</button><button type="button" id="copyItinerary" class="sub-button">複製行程貼到 LINE　↗</button><button type="button" id="sharePage" class="sub-button">分享這份旅行提案　↗</button></div>
-<p class="extras-note">* 重要：漢來海港巨蛋店公告將於 2027/2/14 後改裝，本團 2027/1/14 不在停業期間；團體訂位仍須完成確認。</p>
+<div class="quote-action"><button type="button" id="copyQuote" class="sub-button primary">複製目前試算結果　↗</button><button type="button" id="copyItinerary" class="sub-button">複製行程貼到 LINE　↗</button><button type="button" id="downloadContractPdf" class="sub-button pdf-download-btn">下載 A4 簽認版 PDF　⬇</button><button type="button" id="sharePage" class="sub-button">分享這份旅行提案　↗</button></div>
+<p class="pdf-download-note">書面 PDF 為重新排版的兩頁 A4 行程／報價確認附件；下載時會套用目前車數、人數與對客團費。若未輸入對客售價，簽認欄保留空格，不會顯示內部成本。</p><p class="extras-note">* 重要：漢來海港巨蛋店公告將於 2027/2/14 後改裝，本團 2027/1/14 不在停業期間；團體訂位仍須完成確認。</p>
 </div></section>
 </main>
 <footer class="footer"><div class="wrap"><div class="footer-in">
@@ -409,6 +473,84 @@ document.addEventListener('keydown',e=>{
  }
 });
 
+})();
+</script>
+<script>
+(()=>{
+'use strict';
+const trigger=document.getElementById('downloadContractPdf');
+if(!trigger)return;
+const baseMarkup="\n<div class=\"cp-page\" aria-label=\"簽認附件第一頁\">\n  <div class=\"cp-header\">\n    <div class=\"cp-brand\"><img class=\"cp-logo\" src=\"__CATHAY_LOGO__\" alt=\"\"><div>國泰人壽　竹鴻通訊處<small>CATHAY LIFE · YEAR-END STAFF TRIP</small></div></div>\n    <span class=\"cp-tag\">行程與報價簽認附件／01</span>\n  </div>\n  <div class=\"cp-headline\">\n    <div><div class=\"cp-kicker\">2027 KAOHSIUNG · ONE-DAY JOURNEY</div><h1 class=\"cp-h1\">高雄尾牙一日遊<br>行程確認書</h1><p class=\"cp-subtitle\">竹山出發 · 岡山醒村 · 漢來海港 · 漢神巨蛋</p></div>\n    <div class=\"cp-day\"><strong>1/14</strong><small>THURSDAY<br>2027</small></div>\n  </div>\n  <div class=\"cp-route-strip\">醒村文化景觀園區　→　漢來海港巨蛋店自助午宴　→　漢神巨蛋 Shopping</div>\n  <div class=\"cp-section-head\"><b>當日行程安排</b><span>TRAVEL ITINERARY</span></div>\n  <ol class=\"cp-rows\">\n    <li><time>08:00</time><div><h3>竹山集合 · 遊覽車出發</h3><p>由竹山搭乘專車南下高雄，集合地點及分車名單由雙方確認。</p></div></li>\n    <li><time>10:00–10:50</time><div><h3>醒村文化景觀園區</h3><p>走訪岡山眷村歷史建築、拱廊及相關文化展示，自由拍照。</p></div></li>\n    <li><time>10:50–11:30</time><div><h3>遊覽車接駁 · 前往漢神巨蛋</h3><p>由岡山前往左營，預留交通、遊覽車上下客及餐廳報到時間。</p></div></li>\n    <li><time>11:30–14:00</time><div><h3>漢來海港巨蛋店 · 自助午宴</h3><p>於漢神巨蛋 5F 享用 Buffet 自助餐；團體訂位須事先確認。</p></div></li>\n    <li><time>14:00–16:00</time><div><h3>漢神巨蛋 Shopping 樂</h3><p>百貨自由活動；個人購物及額外餐飲消費自理，統一集合。</p></div></li>\n    <li><time>16:00 起</time><div><h3>專車返回竹山</h3><p>16:00 集合發車；原規劃約 18:30–19:30 抵達，依交通狀況調整。</p></div></li>\n  </ol>\n  <div class=\"cp-metas\">\n    <div class=\"cp-meta\"><span>活動日期</span><b>2027 年 1 月 14 日（四）</b></div>\n    <div class=\"cp-meta\"><span>交通方式</span><b>43 人座 × __BUSES__ 台</b></div>\n    <div class=\"cp-meta\"><span>規劃人數</span><b>__PEOPLE__ 人</b></div>\n  </div>\n  <div class=\"cp-notebox\">本頁為行程簽認附件。未確認之訂位、價格及其他條件應於簽署前補齊；醒村及漢神巨蛋一般入場不另計門票。變更依正式契約及雙方書面確認辦理。</div>\n  <div class=\"cp-bottom\"><strong>威全旅行社 · WEIQUAN TRAVEL</strong><span>2027.01.14 / PAGE 01 OF 02</span></div>\n</div>\n<div class=\"cp-page\" aria-label=\"簽認附件第二頁\">\n  <div class=\"cp-header\">\n    <div class=\"cp-brand\"><img class=\"cp-logo\" src=\"__WEIQUAN_LOGO__\" alt=\"\" style=\"width:115px;object-fit:contain\"><div>威全旅行社<small>WEIQUAN TRAVEL · CONTRACT ATTACHMENT</small></div></div>\n    <span class=\"cp-tag\">行程與報價簽認附件／02</span>\n  </div>\n  <div class=\"cp-page2-heading\"><div class=\"cp-kicker\">SERVICE · PRICE · SIGNATURE</div><h2 class=\"cp-h2\">服務內容與費用簽認</h2><p>供雙方確認行程、服務範圍與對客售價；請於完成訂位及正式價格確認後簽署。</p></div>\n  <div class=\"cp-facts\">\n    <div class=\"cp-fact\"><small>活動日期</small><strong>2027 / 01 / 14</strong></div>\n    <div class=\"cp-fact\"><small>遊覽車台數</small><strong>__BUSES__ 台</strong></div>\n    <div class=\"cp-fact\"><small>全團人數</small><strong>__PEOPLE__ 人</strong></div>\n  </div>\n  <div class=\"cp-fee\">\n    <div><small>每人對客團費（NT$）</small><strong>__SELLING_RATE__</strong></div>\n    <div><small>整團對客總價（NT$）</small><strong>__SELLING_TOTAL__</strong></div>\n  </div>\n  <p class=\"cp-pricehint\">※ 售價未輸入時保留空欄，請雙方填妥後簽署。網站內部成本不會列入本附件。</p>\n  <h3 class=\"cp-subhead\">費用包含項目</h3>\n  <ul class=\"cp-includes\">\n    <li>竹山往返遊覽車及司機服務</li>\n    <li>隨團領隊、道路及停車服務</li>\n    <li>漢來海港巨蛋店午宴（含服務費）</li>\n    <li>旅行業責任保險</li>\n    <li>回程點心及團務代辦服務</li>\n    <li>紀念 T-shirt 每人一件（單價基準 NT$530）</li>\n  </ul>\n  <p class=\"cp-exclusions\"><b>不包含：</b>個人購物、額外餐飲、其他未列入的服務；醒村與漢神巨蛋一般入園不另收門票。</p>\n  <div class=\"cp-terms\"><strong>簽署前確認：</strong>漢來海港團體訂位、總人數與分車、T-shirt 尺寸、集合地點、付款方式與取消條件。<br><strong>契約效力：</strong>本表為行程／報價確認附件；正式權利義務與退費規範依雙方簽署的適用國內旅遊定型化契約及附件辦理。</div>\n  <div class=\"cp-sign-head\">雙方簽認</div>\n  <div class=\"cp-signs\">\n    <div class=\"cp-sign\"><b>活動單位｜國泰人壽 竹鴻通訊處</b><small>委託方代表／聯絡人：</small><div class=\"cp-lines\">簽章：_____________________<br>日期：_______ 年 ____ 月 ____ 日</div><span class=\"cp-stamp\">單位用印</span></div>\n    <div class=\"cp-sign\"><b>承辦方｜威全旅行社</b><small>承辦代表／聯絡人：</small><div class=\"cp-lines\">簽章：_____________________<br>日期：_______ 年 ____ 月 ____ 日</div><span class=\"cp-stamp\">公司用印</span></div>\n  </div>\n  <p class=\"cp-finalnote\">※ 本文件不取代適用的國內旅遊契約；簽署前應補足未確認事項及正式委託方名稱，並與契約記載一致。</p>\n  <div class=\"cp-bottom\"><strong>威全旅行社 · 用心企劃</strong><span>2027.01.14 / PAGE 02 OF 02</span></div>\n</div>\n";
+function status(text){
+ const toast=document.getElementById('toast');
+ if(!toast)return;
+ toast.textContent=text;
+ toast.classList.add('show');
+ window.setTimeout(()=>toast.classList.remove('show'),3200);
+}
+function loadCDN(url){
+ return new Promise((resolve,reject)=>{
+  const tag=document.createElement('script');tag.src=url;tag.async=true;
+  tag.onload=resolve;tag.onerror=()=>reject(new Error('PDF library could not load: '+url));
+  document.head.append(tag);
+ });
+}
+async function ensureLibraries(){
+ if(!window.html2canvas){
+  try{await loadCDN('https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js');}
+  catch(e){await loadCDN('https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js');}
+ }
+ if(!window.jspdf || !window.jspdf.jsPDF){
+  try{await loadCDN('https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.2/jspdf.umd.min.js');}
+  catch(e){await loadCDN('https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js');}
+ }
+ if(!window.html2canvas || !window.jspdf || !window.jspdf.jsPDF)throw new Error('PDF library did not initialize');
+}
+const format=n=>new Intl.NumberFormat('zh-TW').format(n);
+trigger.addEventListener('click',async()=>{
+ if(trigger.disabled)return;
+ const previous=trigger.textContent;trigger.disabled=true;trigger.textContent='正在製作 A4 PDF…';
+ let root=null;
+ try{
+  await ensureLibraries();
+  const buses=Math.max(1,Math.min(10,Number(document.getElementById('busCount').value)||1));
+  const pax=Math.max(30,Math.min(40*buses,Number(document.getElementById('pax').value)||40));
+  const rateInput=document.getElementById('publicRate').value.trim();
+  const rate=Number(rateInput);
+  const hasRate=rateInput!=='' && Number.isInteger(rate) && rate>0 && rate<=1000000;
+  const docHTML=baseMarkup
+   .replaceAll('__CATHAY_LOGO__',document.querySelector('.cathay-mark')?.src||'')
+   .replaceAll('__WEIQUAN_LOGO__',document.querySelector('.footer-brand img')?.src||'')
+   .replaceAll('__BUSES__',String(buses))
+   .replaceAll('__PEOPLE__',String(pax))
+   .replaceAll('__SELLING_RATE__',hasRate?'NT$ '+format(rate):'NT$ ______________')
+   .replaceAll('__SELLING_TOTAL__',hasRate?'NT$ '+format(rate*pax):'NT$ ______________');
+  root=document.createElement('div');root.id='contractPdfRoot';root.innerHTML=docHTML;
+  document.body.appendChild(root);
+  await document.fonts.ready;
+  await Promise.all([...root.querySelectorAll('img')].map(img=>img.decode?.().catch(()=>{})||Promise.resolve()));
+  const {jsPDF}=window.jspdf;
+  const doc=new jsPDF({orientation:'portrait',unit:'mm',format:'a4',compress:true});
+  const pages=[...root.querySelectorAll('.cp-page')];
+  for(let i=0;i<pages.length;i++){
+   const canvas=await window.html2canvas(pages[i],{
+    scale:2,backgroundColor:'#fffefa',useCORS:true,allowTaint:false,logging:false,scrollX:0,scrollY:0,
+    width:794,height:1123,windowWidth:820,windowHeight:1150
+   });
+   if(i)doc.addPage('a4','portrait');
+   doc.addImage(canvas.toDataURL('image/jpeg',0.94),'JPEG',0,0,210,297,undefined,'FAST');
+  }
+  const filename='國泰竹鴻通訊處_20270114_高雄尾牙_行程報價簽認_'+buses+'車'+pax+'人.pdf';
+  doc.save(filename);
+  status('兩頁 A4 PDF 已製作並開始下載');
+ }catch(error){
+  console.error('PDF export failed',error);
+  status('PDF 下載失敗，請確認網路連線後再試');
+ }finally{
+  if(root)root.remove();
+  trigger.disabled=false;trigger.textContent=previous;
+ }
+});
 })();
 </script>
 </body></html>
